@@ -16,11 +16,11 @@ export default function Experience() {
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
                   <div>
-                    <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.15rem' }}>Junior Software Developer</div>
-                    <div style={{ color: 'var(--accent)', fontWeight: 600, fontSize: '0.95rem', marginTop: '0.2rem' }}>Techolas Technologies</div>
+                    <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.15rem' }}>Junior Software Developer Intern</div>
+                    <div style={{ color: 'var(--accent)', fontWeight: 600, fontSize: '0.95rem', marginTop: '0.2rem' }}>Winhive</div>
                   </div>
                   <div style={{ background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.15)', color: 'var(--accent)', borderRadius: 20, padding: '0.25rem 0.8rem', fontSize: '0.78rem', fontWeight: 600, whiteSpace: 'nowrap' }}>
-                    April 2026 – Present
+                    April 2026 – October 2026
                   </div>
                 </div>
                 <p style={{ color: 'var(--muted)', fontSize: '0.92rem', marginBottom: '1.2rem' }}>
