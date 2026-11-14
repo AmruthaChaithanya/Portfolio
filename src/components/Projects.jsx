@@ -11,7 +11,7 @@ const PROJECTS = [
     tech: ['React', 'Django', 'PostgreSQL', 'Python', 'REST API'],
     filter: 'fullstack',
     github: 'https://github.com/AmruthaChaithanya/Travel_backend',
-    live: 'https://travel-frontend-six-mu.vercel.app/',
+    //live: 'https://travel-frontend-six-mu.vercel.app/',//
   },
   {
     icon: '🌤️',
@@ -21,7 +21,7 @@ const PROJECTS = [
     tech: ['React', 'Vite', 'Django', 'REST API', 'CSS3'],
     filter: 'frontend',
     github: 'https://github.com/AmruthaChaithanya/Weather_backend',
-    live: 'https://weather-frontend-blue-nine.vercel.app/',
+    //live: 'https://weather-frontend-blue-nine.vercel.app/',//
   },
   {
     icon: '📊',
@@ -31,7 +31,7 @@ const PROJECTS = [
     tech: ['FAST Api', 'Python', 'MySQL', 'HTML/CSS'],
     filter: 'backend',
     github: 'https://github.com/AmruthaChaithanya/Student-Activity-Tracker',
-    live: '#',
+    //live: '#',//
   },
 ]
 
