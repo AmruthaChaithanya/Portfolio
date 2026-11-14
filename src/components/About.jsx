@@ -1,7 +1,7 @@
 import { SectionHeader, FadeInWhenVisible } from './Shared'
 
 const highlights = [
-  ['React', 'Frontend'], ['Django', 'Backend'], ['FastAPI', 'APIs'], ['PostgreSQL', 'Database'],
+  ['React', 'Frontend'], ['Django', 'Backend'], ['PostgreSQL', 'Database'],
 ]
 
 export default function About() {
